@@ -1,0 +1,19 @@
+{
+  "name": "glow-booking",
+  "version": "1.9.1",
+  "description": "Glow Booking - WhatsApp appointment booking for makeup salons (version 1)",
+  "type": "module",
+  "main": "src/server.js",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/server.js",
+    "test:launch": "node --test test/launch.test.js",
+    "add-salon": "node scripts/add-salon.js",
+    "test": "node --test test/glow.test.js"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.1",
+    "express": "^5.3.0",
+    "pg": "^8.23.1"
+  }
+}

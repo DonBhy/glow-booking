@@ -1,0 +1,33 @@
+# Render.com reads this file and sets the app up by itself (New > Blueprint).
+# See DEPLOY-FREE.md for the steps.
+services:
+  - type: web
+    name: glow-booking
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: npm ci --omit=dev
+    startCommand: node src/server.js
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      # The database address from Supabase. Render asks you for it.
+      - key: DATABASE_URL
+        sync: false
+      - key: DATABASE_SSL
+        value: "true"
+      - key: SECURE_COOKIES
+        value: "true"
+      # Practice mode. Change to "live" when the WhatsApp number is ready.
+      - key: WHATSAPP_MODE
+        value: mock
+      - key: SEED_ADMIN_EMAIL
+        value: owner@glowdemo.local
+      # Render makes these three up for you. Read them under Environment.
+      - key: SEED_ADMIN_PASSWORD
+        generateValue: true
+      - key: PLATFORM_ADMIN_PASSWORD
+        generateValue: true
+      - key: WHATSAPP_VERIFY_TOKEN
+        generateValue: true
