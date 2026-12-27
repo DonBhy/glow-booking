@@ -1,0 +1,26 @@
+{
+  "name": "Bella Beauty Lounge",
+  "ownerName": "Bella",
+  "ownerWhatsapp": "0712 345 678",
+  "location": "Kilimani, Nairobi",
+  "bookingWhatsapp": "0798 765 432",
+  "phoneNumberId": "",
+  "email": "owner@bellabeauty.example",
+  "password": "",
+  "hours": [
+    { "weekday": 1, "opens": "09:00", "closes": "18:00" },
+    { "weekday": 2, "opens": "09:00", "closes": "18:00" },
+    { "weekday": 3, "opens": "09:00", "closes": "18:00" },
+    { "weekday": 4, "opens": "09:00", "closes": "18:00" },
+    { "weekday": 5, "opens": "09:00", "closes": "18:00" },
+    { "weekday": 6, "opens": "10:00", "closes": "16:00" }
+  ],
+  "services": [
+    { "name": "Soft Glam Makeup", "minutes": 90, "price": 4500 },
+    { "name": "Bridesmaids Makeup", "minutes": 60, "price": 3500, "perPerson": true }
+  ],
+  "artists": [
+    { "name": "Wanjiku", "role": "Senior Makeup Artist" },
+    { "name": "Faith", "role": "Makeup Artist", "services": ["Soft Glam Makeup"] }
+  ]
+}
