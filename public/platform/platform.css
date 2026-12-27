@@ -1,0 +1,16 @@
+.rowline { display: grid; grid-template-columns: 2fr 1fr 1fr auto auto; gap: 8px; align-items: end; padding: 8px 0; border-bottom: 1px solid var(--line); }
+.rowline.artist { grid-template-columns: 1fr 1fr auto; }
+.rowline label { margin: 0; }
+.rowline .check { font-size: 14px; white-space: nowrap; padding-bottom: 10px; }
+.rowline .does { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 4px 16px; }
+.rowline .does label { font-size: 14px; }
+.step { font-family: var(--serif); color: var(--plum); font-size: 20px; margin: 4px 0 12px; }
+.secret { background: var(--ok-bg); border-radius: 12px; padding: 14px; margin: 10px 0; word-break: break-all; }
+.secret b { font-size: 18px; }
+ol.next { padding-left: 20px; margin: 8px 0; }
+ol.next li { margin-bottom: 6px; }
+@media (max-width: 600px) {
+  .rowline, .rowline.artist { grid-template-columns: 1fr 1fr; }
+  .rowline label:first-child { grid-column: 1 / -1; }
+  .head button { width: 100%; }
+}
